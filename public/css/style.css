@@ -1,0 +1,289 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+}
+
+header {
+    width: 100%;
+    height: 16%;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    background: linear-gradient(white, black 400%);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin: 0 0 0 40px;
+}
+
+#logo {
+    width: 100px;
+    margin-right: 50px;
+}
+
+main {
+    position: absolute;
+    top: 16%;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 10px 40px 0 40px;
+    height: 77%;
+    overflow-y: scroll;
+    font-size: 12pt;
+    box-sizing: border-box;
+}
+
+main form {
+    width: 100%;
+}
+
+section.block {
+    width: 25%;
+    min-width: 240px;
+    margin: 3%;
+    padding: 20px;
+    background-color: Gainsboro;
+    border-radius: 10px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    box-sizing: border-box;
+    height: auto;
+    min-height: 0;
+}
+
+section.block.employee-card {
+    width: 100% !important;
+    max-width: none;
+    min-width: 0;
+    height: auto !important;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: stretch;
+    background-color: Gainsboro;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+section.block.employee-card label {
+    display: block;
+    width: 100%;
+}
+
+section.block.employee-card span {
+    display: block;
+    margin-bottom: 6px;
+}
+
+section.block.employee-card input[type="checkbox"] {
+    margin-bottom: 12px;
+}
+
+.employee-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.result-card {
+    margin: 20px auto;
+    max-width: 520px;
+    width: 90%;
+    text-align: center;
+}
+
+.result-card div {
+    width: 100%;
+}
+
+div.avatar {
+    width: 20%;
+    margin-right: 3%;
+}
+
+img {
+    width: 100%;
+}
+
+section.person {
+    width: 100%;
+    display: flex;
+    margin: 3%;
+    justify-content: center;
+}
+
+table {
+    margin-top: 20px;
+    border: 1px solid Gainsboro;
+    border-radius: 10px;
+}
+
+table td,
+th {
+    padding: 10px;
+}
+
+select {
+    width: 100%;
+}
+
+.errors {
+    border: 2px solid red;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.errors ul {
+    list-style-type: none;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+}
+
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.employee-card {
+    width: 40% !important;
+    min-width: 320px;
+    min-height: 200px;
+    padding: 20px;
+    text-align: left;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    box-sizing: border-box;
+}
+
+.employee-card label {
+    display: block;
+    line-height: 1.6;
+}
+
+.employee-card b {
+    display: inline-block;
+    width: 120px;
+}
+
+.employee-card span {
+    display: block;
+}
+
+.checkbox-row {
+    width: 100%;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    font-size: 14pt;
+}
+
+.form-actions {
+    width: 100%;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.submit-button {
+    background-color: #555555;
+    border: none;
+    color: white;
+    padding: 12px 24px;
+    font-size: 14pt;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+a {
+    color: black;
+}
+
+button.but {
+    background-color: #555555; /* Green */
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 6px 0px;
+    cursor: pointer;
+}
+
+footer {
+    font-size: 13pt;
+    width: 100%;
+    height: 6%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(black -400%, white);
+    position: fixed;
+    bottom: 0;
+}
+
+.sidepanel {
+    height: 90%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    right: 0;
+    background-color: SlateGrey;
+    overflow-x: hidden;
+    padding-top: 60px;
+    transition: 0.5s;
+}
+
+.sidepanel a {
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    font-size: 16pt;
+    color: black;
+    display: block;
+}
+
+.sidepanel a:hover {
+    color: #fff5ee;
+}
+
+.sidepanel .closebtn {
+    position: absolute;
+    top: 0;
+    right: 25px;
+    font-size: 36px;
+    margin-left: 50px;
+}
+
+.openbtn {
+    font-size: 16pt;
+    cursor: pointer;
+    background-color: Gray;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+}
+
+.openbtn:hover {
+    background-color: SlateGrey;
+}
